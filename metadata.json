@@ -1,0 +1,6 @@
+{
+  "name": "AutoCAD PyStudio",
+  "description": "Modul otomasi AutoCAD berbasis Python untuk gambar teknik komponen mekanikal dan tata letak pallet array parametrik lengkap dengan antarmuka langsung di AutoCAD, dokumentasi, dan panduan instalasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
